@@ -1,0 +1,14 @@
+{
+  "name": "8726cryptohawksweb",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rebuilt static site for 8726 CryptoHawks",
+  "scripts": {
+    "start": "npx serve -s src -l 3000",
+    "build": "echo 'No build step required for static site'",
+    "test": "echo 'No tests configured yet'"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
